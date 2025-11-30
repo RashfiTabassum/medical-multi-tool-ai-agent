@@ -1,0 +1,11 @@
+openai
+langchain
+langchain-openai
+langchain-community
+pandas
+# sqlite3-binary
+serpapi
+python-dotenv
+fastapi
+uvicorn
+streamlit
